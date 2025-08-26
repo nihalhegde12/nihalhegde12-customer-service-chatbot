@@ -1,0 +1,39 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": ["Hello! How can I help you today?", "Hi there! How may I assist you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye"],
+      "responses": ["Goodbye! Have a great day!", "See you soon!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thx"],
+      "responses": ["You're welcome!", "Happy to help!"]
+    },
+    {
+      "tag": "product_info",
+      "patterns": ["Tell me about your products", "What do you sell?", "Show products"],
+      "responses": ["We offer electronics, clothing, and home appliances."]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["Where is my order?", "Track order", "Order status"],
+      "responses": ["Please provide your order ID to check the status."]
+    },
+    {
+      "tag": "refund_policy",
+      "patterns": ["What is your refund policy?", "Return policy", "Money back"],
+      "responses": ["You can request a refund within 30 days of purchase."]
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["Do you provide free shipping?", "Shipping charges", "Delivery cost"],
+      "responses": ["Yes, we provide free shipping on orders above $50."]
+    }
+  ]
+}
